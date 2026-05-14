@@ -1,0 +1,30 @@
+> Ver com o claude se ele consegue personalizar mensagem de envio para botão whatsapp
+
+> Adicionar planos de corte (se a barbearia possuir)
+
+
+1 > Inicio com endereço/horario de funcionamento
+
+
+
+
+2 > Agendamento 
+Preços dos cortes separando em cards cada preço e em cada card ter o botão do whatsapp para o cliente realizar o agendamento
+
+
+
+3 > O que nosso ambiente oferece
+
+
+
+4 > Sobre nós
+Adicionar avaliações dos clientes
+
+
+
+
+5 > BOTÃO WHATSAPP DANDO ENFASE AO AGENDAMENTO
+
+
+
+SUGERIR AO CLIENTE ADICIONAR O SITE AO GOOGLE BUSINESS
